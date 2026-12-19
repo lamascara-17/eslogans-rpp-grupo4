@@ -1,0 +1,12 @@
+codigo,marca,eslogan,descripcion,candidatos
+S01,RPP,"RPP. Confianza y credibilidad por todos los medios.","Identificativo de la emisora: voz con fondo musical, aprox. 6 s",C03:0.0-6.0
+S02,Atrevia,"Atrevia, recomendado por veterinarios, aprobado por… un peludo como tú.","Cierre de los anuncios de Atrevia (antipulgas para mascotas): voz, aprox. 5 s",C15:0.0-5.0
+S03,Plus Energía,"Plus Energía, la energía que impulsa el desarrollo sostenible del Perú.","Cierre de las cápsulas «Guardián de la Navidad»: voz, aprox. 5 s",C62:22.3-27.2 C92:22.7-27.5
+S04,Platanitos,"¡Platanitos!","Logo sonoro cantado de la zapatería Platanitos, aprox. 2,5 s",C32
+S05,Medical,"Medical, especialistas de rinoplastías.","Frase de marca de la clínica Medical (se dice al inicio y al final del anuncio), aprox. 2 s",C38:18.2-20.7
+S06,Scotiabank,"Scotiabank. Tienes más de lo que crees.","Cierre de los anuncios de Scotiabank: logo sonoro + voz, aprox. 4 s",C52:0.0-4.0
+S07,OpaLux,"OpaLux, calidad y garantía a excelente precio.","Cierre de los anuncios de focos LED OpaLux: voz, aprox. 3 s",C42:16.1-19.5
+S08,Flow,"Flow, pagos que fluyen.","Cierre de los anuncios de la pasarela de pagos Flow: voz, aprox. 2 s",C39:16.1-18.3
+S09,BCP,"Contigo y con todos, BCP.","Cierre de los anuncios institucionales del BCP: voz, aprox. 2,5 s",C77:3.4-5.8
+S10,Panetón Gloria,"Panetón Gloria, el sabor irresistible de la Navidad. Gloria, lo estás haciendo bien.","Cierre del anuncio de Panetón Gloria: voz, aprox. 5,5 s",C67:13.8-19.6
+OTROS,—,—,"Todo lo que no es uno de los eslóganes anteriores (noticias, música, otros anuncios)",

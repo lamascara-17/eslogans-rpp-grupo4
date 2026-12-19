@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: eslogans-rpp-grupo4
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/salud
+    autoDeploy: true
